@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<circle cx="200" cy="200" r="174" fill="#071126" fill-opacity=".92" stroke="#e7bd59" stroke-width="7"/>
+<circle cx="200" cy="200" r="163" fill="none" stroke="#e7bd59" stroke-width="3"/>
+<text x="200" y="247" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="164" letter-spacing="-18" fill="#efc45e">NW</text>
+</svg>
